@@ -98,6 +98,26 @@ const projects = [
     demoUrl: "https://synexa-ashy.vercel.app",
     githubUrl: "https://github.com/SamiTelo/SyneXe",
   },
+  {
+    id: 6,
+    key: "restoexpress",
+    image: "/assets/projects/resto-express.png",
+    skills: [
+      "/assets/skills/nextjs.svg",
+      "/assets/skills/figma.svg",
+      "/assets/skills/react-icon.svg",
+      "/assets/skills/tailwindcss-icon.svg",
+      "/assets/skills/typescript-icon.svg",
+      "/assets/skills/nestjs.svg",
+      "/assets/skills/nodejs-icon.svg",
+      "/assets/skills/prisma-icon.svg",
+      "/assets/skills/github-icon.svg",
+      "/assets/skills/git-icon.svg",
+      "/assets/skills/postgresql-icon.svg",
+    ],
+    demoUrl: "https://restoexpress-web.vercel.app/",
+    githubUrl: "https://github.com/SamiTelo",
+  },
 ];
 
 export const ProjectSection = () => {

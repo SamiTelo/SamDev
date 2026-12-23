@@ -137,8 +137,12 @@
       "description": "API backend complète avec NestJS, Prisma et PostgreSQL, sécurisée par JWT (Refresh Tokens, rôles & permissions, Cookies HttpOnly), incluant des modules métier (Players, Teams, Positions) ainsi que le monitoring (Prometheus, Grafana) et le tracking d’erreurs (Sentry)."
     },
     "synexa": {
-      "title": "SyneXa — Solution & Technologies IT (Next.js)",
+      "title": "SyneXa — Solution & Technologies IT (Next.js, NestJS, PostgreSQL)",
       "description": "Ce site a été conçu pour présenter une agence IT moderne, mettre en avant ses domaines d’expertise et permettre aux entreprises de découvrir facilement ses services et de prendre contact rapidement."
+    },
+     "restoexpress": {
+      "title": "RestoExpress | NextJS . NestJS . Prisma . Auth . postgreSQL",
+      "description": "Ce site a été conçu pour présenter un restaurant moderne, mettre en avant ses plats et permettre aux clients de passer commande facilement."
     }
   }
   },

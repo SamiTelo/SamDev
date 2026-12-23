@@ -138,6 +138,10 @@
     "synexa": {
     "title": "SyneXa — IT Solution & Technologies (Next.js)",
     "description": "This site was designed to present a modern IT agency, highlight its areas of expertise, and allow companies to easily discover its services and get in touch quickly."
+    },
+     "restoexpress": {
+      "title": "RestoExpress | NextJS . NestJS . Prisma . Auth . postgreSQL",
+      "description": "This site was designed to present a modern restaurant, highlight its dishes, and allow customers to order easily."
     }
    }  
   },
